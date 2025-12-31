@@ -1,0 +1,220 @@
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Black.woff2') format('woff2'),
+        url('Quasimoda-Black.woff') format('woff'),
+        url('Quasimoda-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-BlackItalic.woff2') format('woff2'),
+        url('Quasimoda-BlackItalic.woff') format('woff'),
+        url('Quasimoda-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Bold.woff2') format('woff2'),
+        url('Quasimoda-Bold.woff') format('woff'),
+        url('Quasimoda-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-BoldItalic.woff2') format('woff2'),
+        url('Quasimoda-BoldItalic.woff') format('woff'),
+        url('Quasimoda-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-ExtraBoldItalic.woff2') format('woff2'),
+        url('Quasimoda-ExtraBoldItalic.woff') format('woff'),
+        url('Quasimoda-ExtraBoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-ExtraBold.woff2') format('woff2'),
+        url('Quasimoda-ExtraBold.woff') format('woff'),
+        url('Quasimoda-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-ExtraLight.woff2') format('woff2'),
+        url('Quasimoda-ExtraLight.woff') format('woff'),
+        url('Quasimoda-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-ExtraLightItalic.woff2') format('woff2'),
+        url('Quasimoda-ExtraLightItalic.woff') format('woff'),
+        url('Quasimoda-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda HairLine';
+    src: url('Quasimoda-HairLine.woff2') format('woff2'),
+        url('Quasimoda-HairLine.woff') format('woff'),
+        url('Quasimoda-HairLine.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda HairLine';
+    src: url('Quasimoda-HairLineItalic.woff2') format('woff2'),
+        url('Quasimoda-HairLineItalic.woff') format('woff'),
+        url('Quasimoda-HairLineItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Heavy.woff2') format('woff2'),
+        url('Quasimoda-Heavy.woff') format('woff'),
+        url('Quasimoda-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-HeavyItalic.woff2') format('woff2'),
+        url('Quasimoda-HeavyItalic.woff') format('woff'),
+        url('Quasimoda-HeavyItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Italic.woff2') format('woff2'),
+        url('Quasimoda-Italic.woff') format('woff'),
+        url('Quasimoda-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Light.woff2') format('woff2'),
+        url('Quasimoda-Light.woff') format('woff'),
+        url('Quasimoda-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-LightItalic.woff2') format('woff2'),
+        url('Quasimoda-LightItalic.woff') format('woff'),
+        url('Quasimoda-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Medium.woff2') format('woff2'),
+        url('Quasimoda-Medium.woff') format('woff'),
+        url('Quasimoda-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-MediumItalic.woff2') format('woff2'),
+        url('Quasimoda-MediumItalic.woff') format('woff'),
+        url('Quasimoda-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Regular.woff2') format('woff2'),
+        url('Quasimoda-Regular.woff') format('woff'),
+        url('Quasimoda-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-SemiBoldItalic.woff2') format('woff2'),
+        url('Quasimoda-SemiBoldItalic.woff') format('woff'),
+        url('Quasimoda-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-SemiBold.woff2') format('woff2'),
+        url('Quasimoda-SemiBold.woff') format('woff'),
+        url('Quasimoda-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-ThinItalic.woff2') format('woff2'),
+        url('Quasimoda-ThinItalic.woff') format('woff'),
+        url('Quasimoda-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Quasimoda';
+    src: url('Quasimoda-Thin.woff2') format('woff2'),
+        url('Quasimoda-Thin.woff') format('woff'),
+        url('Quasimoda-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+

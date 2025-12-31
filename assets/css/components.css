@@ -1,0 +1,16 @@
+.header-container{
+    @apply lg:px-[55px] px-[24px]
+}
+
+.container-fluid {
+    @apply lg:px-[55px] md:px-[30px] px-[25px]
+}
+
+.container-fluid-lg{
+    @apply lg:px-[40px] px-[20px]
+}
+
+
+.container-fluid-main{
+    @apply xl:px-[130px] lg:px-[65px] px-[33px]
+}

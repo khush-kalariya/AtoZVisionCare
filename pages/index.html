@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="../dist/style.css" />
+</head>
+
+
+<body>
+  <header class="absolute top-0 w-full z-20">
+    
+    <div class="bg-primary">
+      <div class="container-fluid">
+        <div class="w-full flex flex-col lg:flex-row items-center justify-between py-5 gap-4">
+          
+          <div class="w-full lg:w-7/12 xl:w-6/12 header-font text-center lg:text-left">
+            
+            <div class="swiper top-slider-swiper h-full">
+              <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                  <p>
+                    Dedicated to our community by providing the finest vision
+                    care.
+                  </p>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                  <p>
+                    Dedicated to our community by providing the finest vision
+                    care.
+                  </p>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                  <p>
+                    Dedicated to our community by providing the finest vision
+                    care.
+                  </p>
+                </div>
+
+                <div class="swiper-slide">
+                  <p>
+                    Dedicated to our community by providing the finest vision
+                    care.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side -->
+          <div class="hidden lg:block w-full lg:w-4/12 xl:w-6/12">
+            <ul class="flex justify-center lg:justify-end text-white">
+              <!-- Item 1 -->
+              <li
+                class="relative flex items-center after:content-[''] after:w-px after:h-6 after:bg-white after:mx-7 last:after:hidden header-font font-bold">
+                <a href="#" aria-label="Schedule An Appointment"
+                  class="flex items-center gap-2.5 hover:text-color-green2 transition-colors ">
+                  <img src="../assets/images/calendar (2) 1.svg" alt="calendar" width="20" height="20" />
+                  <span class="">Schedule An Appointment</span>
+                </a>
+              </li>
+
+              <!-- Item 2 -->
+              <li class="relative flex items-center header-font">
+                <a href="#" aria-label="Secure Records"
+                  class="flex items-center gap-2.5 hover:text-color-green2 transition-colors">
+                  <img src="../assets/images/shield-svgrepo-com 1.svg" alt="calendar" width="20" height="20" />
+                  <span class="">Secure Records</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- main header-->
+    <div id="mainHeader" class="header-container w-full  py-[13.74px]  z-10">
+      <div  class="flex items-center justify-between h-full">
+        <button id="menuBtn" class="lg:hidden flex flex-col justify-between w-6 h-5" aria-label="nav">
+          <span class="block menu-line"></span>
+          <span class="block menu-line"></span>
+          <span class="block menu-line"></span>
+        </button>
+
+        <!-- Logo -->
+        <div class="flex-1 lg:flex-none flex justify-center lg:justify-start">
+          <a href="#">
+            <img src="../assets/images/Logo.png" alt="Logo" class="lg:w-[223px] md:w-50 w-35  h-auto" />
+          </a>
+        </div>
+
+        <nav>
+        <ul id="navMenu" class="flex lg:flex flex-col lg:flex-row gap-12 lg:gap-[55px] header-font absolute lg:sticky top-full left-0 !w-full lg:w-auto h-screen lg:h-auto bg-secondary lg:bg-transparent p-6 lg:p-0 z-20">
+          <li class="navtitle-animation"><a href="#">About Us</a></li>
+          <li class="navtitle-animation"><a href="#">Our Services</a></li>
+          <li class="navtitle-animation"><a href="#">Contact Us</a></li>
+
+          <hr class="lg:hidden">
+
+          <div class="lg:hidden flex flex-col items-center gap-5">
+
+            <li class="lg:hidden flex items-center gap-2">
+              <img src="../assets/images/shield-svgrepo-com 1.svg" alt="calendar" width="20" height="20" />
+                  <span class="">Secure Records</span>
+            </li>
+
+            <li class="lg:hidden flex items-center gap-2">
+              <img src="../assets/images/calendar (2) 1.svg" alt="calendar" width="20" height="20" />
+              <span class="">Schedule An Appointment</span>
+            </li>
+
+            <li class="lg:hidden flex items-center gap-2 ">
+              <img src="../assets/images/call-answer 1.svg" alt="Phone" />
+              <span>707.822.7641</span>
+            </li>
+          </div>
+
+          
+        </ul>
+      </nav>  
+
+        <div class="flex items-center gap-10 header-font">
+          <a href="tel:7078227641" class="hidden lg:flex items-center gap-2 navtitle-animation">
+            <img src="../assets/images/call-answer 1.svg" alt="Phone" />
+            <span>707.822.7641</span>
+          </a>
+
+          <img src="../assets/images/search (1) 3.svg" alt="Search" class="cursor-pointer" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative w-full h-full z-10">
+    <!-- Swiper -->
+    <div class="swiper simpleSwiper !overflow-x-clip !overflow-y-visible">
+      
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <div class="swiper-slide relative w-full h-full">
+          <!-- Background Image -->
+          <div class="absolute inset-0 w-full h-full ">
+            <img src="../assets/images/main-bg.webp" alt="Background" class="w-full h-full object-cover"/>
+            <div class="absolute inset-0 bg-darkgreen opacity-96"></div>
+          </div>
+
+          <!-- Content -->
+          <div class="relative z-10 lg:pt-46 md:pt-48 pt-52">
+            <div class="container-fluid-main">
+              <div class="flex lg:flex-nowrap flex-wrap items-center justify-center w-full lg:gap-[55px] gap-[20px]">
+                <div class="w-full lg:w-5/12">
+                  <div
+                    class="lg:text-[32px] text-2xl font-extralight text-white tracking-[0.8px] uppercase mb-5 lg:text-left text-center">
+                    <h3>Schedule your</h3>
+                    <h1 class="bigtitle">annual eye exam with us, today</h1>
+                  </div>
+                  <div class="flex justify-center lg:block">
+                      <a href="javascript:void(0);" class="section-button">Contact Us</a>
+                  </div>
+                </div>
+                <div class="w-full lg:w-7/12 translate-y-5">
+                  <div class="img portrait drop-shadow-menu">
+                    <img src="../assets/images/main-bg.webp" class="w-full lg:h-[670px] h-auto object-cover"
+                      alt="Vision care professional">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide relative w-full h-full">
+          <!-- Background Image -->
+          <div class="absolute inset-0 w-full h-full">
+            <img src="../assets/images/main-bg.webp" alt="Background" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-darkgreen opacity-96"></div>
+          </div>
+
+          <!-- Content -->
+          <div class="relative z-10 lg:pt-46 md:pt-48 pt-60">
+            <div class="container-fluid-main">
+              <div class="flex lg:flex-nowrap flex-wrap items-center justify-center w-full lg:gap-[55px] gap-[20px]">
+                <div class="w-full lg:w-5/12">
+                  <div
+                    class="lg:text-[32px] text-2xl font-light text-white tracking-[0.8px] uppercase mb-5 lg:text-left text-center">
+                    <h3>Offering The Only </h3>
+                    <h1 class="bigtitle">Are All Under Warranty.</h1>
+                  </div>
+                  <div class="flex justify-center lg:block">
+                      <a href="javascript:void(0);" class="section-button">Contact Us</a>
+                  </div>
+                </div>
+                <div class="w-full lg:w-7/12 translate-y-5">
+                  <div class="img portrait drop-shadow-menu">
+                    <img src="../assets/images/main-bg.webp" class="w-full lg:h-[670px] h-auto object-cover"
+                      alt="Vision care professional">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+      <div
+        class="lg:pt-0 pt-[70px] !z-50 flex justify-center gap-10 mt-4 ">
+      
+        <div class="swiper-button-prev-custom2  cursor-pointer lg:absolute left-12 top-[500px] z-1">
+
+          <img src="../assets/images/left-reload.svg" alt="prev" width="20" height="20" class="hidden lg:block">
+
+          <img src="../assets/images/reload-top-green.svg" alt="prev" width="20" height="20" class="block lg:hidden">
+        </div>
+
+
+        <div class="swiper-button-next-custom1 cursor-pointer lg:absolute right-12 top-[500px] z-1">
+
+          <img src="../assets/images/right-reload.svg" alt="next" width="20" height="20" class="hidden lg:block">
+
+          <img src="../assets/images/reload-bottom-green.svg" alt="next" width="20" height="20" class="block lg:hidden">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="">
+      <div class="container-fluid-lg">
+        <div class="lg:py-[75px] py-[55px]">
+          <div class="flex flex-col items-center justify-start m-0 p-0 w-full relative mb-[55px] lgscreen:px-30">
+            <div class="w-full lg:w-10/12">
+              <div class="green-title-2 uppercase mb-[20px] text-center">
+                <h3>
+                  Your Trusted
+                </h3>
+                <h2 class="green-title-1">
+                  Arcata Optometrist
+                </h2>
+              </div>
+              <div class="text-center w-full max-w-[950px] mx-auto font-secondary text-fontgray font-light space-y-[20px]">
+                <p>
+                  At A to Z Eye Care, we strive to be your trusted local
+                  optometrist. Our knowledgeable doctors and friendly staff
+                  proudly provide a variety of optical services, as well as
+                  eye examinations, LASIK comanagement, and more! We are
+                  honored that our patients continue to put their trust in us,
+                  and are grateful that for 50 years now you have allowed us
+                  to provide for all your vision care needs!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Swiper Container -->
+          <div class="swiper OurVisionServices">
+            <div class="swiper-wrapper">
+
+              <!-- Slide 1 -->
+              <div class="swiper-slide">
+                <a href="javascript:void(0);" class=" block overflow-hidden">
+                  <div class="aspect-[270/380] relative">
+                    <img src="../assets/images/image 1.webp" class="absolute inset-0 w-full h-full object-cover"
+                      alt="Eye Examinations">
+                  </div>
+                  <div class="overlay-text">
+                    <div class="title-White uppercase text-center max-w-[200px]">
+                      <p class="">Eye Examinations</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="swiper-slide">
+                <a href="javascript:void(0);" class=" block overflow-hidden">
+                  <div class="aspect-[270/380] relative">
+                    <img src="../assets/images/image-2.webp" class="absolute inset-0 w-full h-full object-cover"
+                      alt="Contact Lenses">
+                  </div>
+                  <div class="overlay-text">
+                    <div class="title-White uppercase text-center max-w-[300px]">
+                      <p class="">Contact Lenses</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="swiper-slide">
+                <a href="javascript:void(0);" class="block overflow-hidden ">
+                  <div class="aspect-[270/380] relative">
+                    <img src="../assets/images/image-3.webp" class="absolute inset-0 w-full h-full object-cover bg-left"
+                      alt="Eye Care Technology">
+                  </div>
+                  <div class="overlay-text">
+                    <div class="title title-White uppercase text-center max-w-[200px]">
+                      <p>Eye Care Technology</p>
+                      
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="swiper-slide">
+                <a href="javascript:void(0);" class=" block overflow-hidden">
+                  <div class="aspect-[270/380] relative">
+                    <img src="../assets/images/image-4.webp" class="absolute inset-0 w-full h-full object-cover "
+                      alt="Lasik">
+                  </div>
+                  <div class="overlay-text">
+                    <div class="title title-White uppercase text-center">
+                      <span>Lasik</span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="swiper-slide">
+                <a href="javascript:void(0);" class=" block overflow-hidden">
+                  <div class="aspect-[270/380] relative">
+                    <img src="../assets/images/image-5.webp" class="absolute inset-0 w-full h-full object-cover"
+                      alt="Children's Eye Care">
+                  </div>
+                  <div class="overlay-text">
+                    <div class="title title-White uppercase text-center max-w-[200px]">
+                      <p>Children’s Eye Care</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-base-light py-[55px]">
+    <div class="container-fluid-lg">
+      <div class="flex flex-col items-center justify-center m-0 p-0 w-full relative mb-[55px]">
+        <div class="w-full lg:w-10/12 text-center">
+          <div class="green-title-1">
+            <h2>
+              Our Brands
+            </h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper brand-slide">
+        <div class="swiper-wrapper max-h-20 items-center">
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/calvin klein.png" class="w-full h-10 object-contain block mx-auto"
+                  alt="Calvin Klein">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/dkny.png" class="w-full h-[50px] object-contain block mx-auto" alt="dkny">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/guccl.png" class="w-full h-10 object-contain block mx-auto" alt="Dior">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/kate spade.png" class="w-full h-20 object-contain block mx-auto" alt="Gucci">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/lacoste.png" class="w-full h-20 object-contain block mx-auto"
+                  alt="Kate Spade">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide h-full">
+            <div class="card h-full flex items-center justify-center">
+              <div class="img">
+                <img src="../assets/images/oakely.png" class="w-full h-20 object-contain block mx-auto" alt="Lacoste">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="w-full lg:py-[100px] py-[55px]">
+    <div class="container-fluid">
+      <div class="flex flex-wrap items-center w-full gap-[55px]">
+        <!-- Left Column (Image) -->
+        <div class="w-full lg:w-7/12">
+          <img src="../assets/images/image (8).webp" alt="Eye Care" width="750" height="640" class="w-full h-auto">
+        </div>
+
+        <!-- Right Column (Text + Button) -->
+
+        <div class="w-full lg:w-4/12 ">
+          <div class="green-title-2 uppercase mb-5 lg:text-left text-center leading-[55px]">
+            <h3>Our Exclusive</h3>
+            <h2 class="green-title-1">Warranty</h2>
+          </div>
+
+          <div class="text-caption">
+            <p>
+              We are thankful that our patients choose to come to us for eyewear. We care about satisfaction so offer a
+              warranty on our prescriptions and glasses. If you are not happy with frames or lenses, bring them back
+              within 90 days so we can remake them. If we cannot find eyewear to improve vision, we offer a partial
+              refund within 90 days of purchase date. We also offer a one year scratch warranty on our lenses.
+            </p>
+
+          </div>
+
+
+          <div class="italic lg:text-left text-center font-bold block mb-10 font-secondary text-fontgray">
+            <i>
+              *Some exclusions apply
+            </i>
+          </div>
+
+
+          <div class="flex lg:justify-start justify-center">
+            <div class="section-button inline-block bg-green2">
+            <a href="#">Learn More</a>
+          </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="relative w-full">
+  
+  <div class="block lg:hidden">
+    <img src="../assets/images/background-2.webp" alt="Eye Care"
+         class="w-full h-auto object-cover" />
+  </div>
+
+  <div class="relative lg:bg-[url('../assets/images/background-2.webp')] lg:bg-cover lg:bg-center lg:bg-no-repeat">
+    <div class="absolute inset-0 hidden lg:block"></div>
+    <div class="relative lg:py-[100px] py-[55px] bg-light-green lg:bg-transparent">
+      <div class="lg:px-[100px] md:px-[55px] px-[27px]">
+        <div class="w-full lg:w-8/12">
+
+          <div class="green-title-2 uppercase leading-[55px] mb-5">
+            <h3>A To Z Eye Care:</h3>
+            <h2 class="green-title-1">Your Optometrist</h2>
+          </div>
+
+          <div class="text-caption-1 max-w-[661px] lg:text-white text-fontgray">
+            <p>
+              At A to Z Eye Care we provide the best vision care and the finest service to Arcata, Eureka, and the cities in and near Humboldt County, CA. We see people not only as patients but also as friends and family. We are honored that our patients put their trust in us and we have loved getting to know our community over the years. We are grateful, that for 50 years, you have trusted us with your vision care needs and look forward to your next, or first, visit! To schedule an appointment call us today at 707.822.7641 or contact us online!
+            </p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row gap-5 mt-5">
+            <a href="tel:7078227641"
+               class="section-button !flex gap-2 !items-center justify-center">
+              <img src="../assets/images/call-answer 1.svg" alt="">
+              707.822.7641
+            </a>
+
+            <a href="#" class="section-button inline-block">
+              Contact Us
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="py-[55px] lg:py-[100px]">
+    <div class="lg:px-[100px] px-[25px]">
+      <div class="flex flex-wrap items-center justify-center w-full gap-10">
+        <div class="w-full lg:w-10/12">
+          <div class="text-center">
+            <h2 class="green-title-1">
+              Glasses Vs. Contacts
+            </h2>
+            <h3 class="lg:text-[32px] text-2xl font-secondary font-light text-darkgreen tracking-[0.8px] uppercase">
+              Which eyewear is right for me?
+            </h3>
+          </div>
+        </div>
+        <div class="w-full lg:w-10/12">
+          <div class="flex flex-col items-center justify-center w-full gap-[10px]">
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 lg:py-5 lg:pb-2.5 lg:px-7 pt-2.5 pb-[5px]"></div>
+              <div class="flex-1 lg:py-5 lg:pb-2.5 lg:px-7 pt-2.5 pb-[5px]">
+                <div class="flex flex-col items-center justify-center gap-2.5 text-center">
+                  <div class="img">
+                    <img src="../assets/images/glasses 2.svg" width="48" height="28" class="max-w-full h-auto block"
+                      alt="glasses">
+                  </div>
+                  <div class="lg:text-[20px] text-[14px] font-bold font-secondary text-darkgreen uppercase">
+                    <h4>
+                      Glasses
+                    </h4>
+                  </div>
+                </div>
+              </div>
+              <div class="flex-1 lg:py-5 lg:pb-2.5 lg:px-7 pt-2.5 pb-[5px]">
+                <div class="flex flex-col items-center justify-center gap-[10px] text-center">
+                  <div class="img">
+                    <img src="../assets/images/contacts case 2.svg" width="30" height="28"
+                      class="max-w-full h-auto block" alt="Contacts">
+                  </div>
+                  <div class="lg:text-[20px] text-[14px] font-bold font-secondary text-darkgreen uppercase">
+                    <h5>
+                      Contacts
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Ideal for an active lifestyle
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Easy to store
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+            </div>
+
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Protects eyes from dust and debris
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+            </div>
+
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Affordable to replace
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Easy to wear
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+            </div>
+
+            <div class="flex flex-row items-stretch w-full gap-[10px]">
+              <div class="flex-2 bg-light-Grey lg:pt-[22px] lg:pb-[18px] lg:px-7 py-2.5 px-3.5">
+                <div class="font-normal font-secondary text-fontgray">
+                  <p>
+                    <strong>
+                      Long-lasting
+                    </strong>
+                  </p>
+                </div>
+              </div>
+              <div class="flex-1 flex justify-center items-center bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+                <div class="img">
+                  <img src="../assets/images/check-mark.svg" class="max-w-full h-auto block mx-auto" width="25"
+                    height="25" alt="check">
+                </div>
+              </div>
+              <div class="flex-1 bg-light-green lg:py-5 lg:px-7 py-2.5 px-3.5">
+
+              </div>
+            </div>
+
+
+
+
+
+
+
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Section -->
+  <section>
+    <div class="w-full h-full lg:py-[100px] py-[55px] base-light">
+      <div class="container-fluid testimonialslider">
+        <div
+          class="flex items-center justify-between w-full lg:gap-[55px] lg:flex-nowrap flex-wrap flex-col lg:flex-row">
+
+          <div class="left-con w-full lg:w-[calc(50%-80px)] xl:w-[calc(100%-670px)]">
+
+
+            <!-- Swiper Container -->
+            <div dir="rtl" class="swiper-container testimonialSwiper flex-row-reverse overflow-hidden">
+              <!-- flex-row-reverse -->
+              <div class="swiper-wrapper w-full">
+
+                <!-- Slide 1 -->
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          khush I moved to the SF Bay Area 7 years ago which sent me to find a new optometrist. After
+                          several
+                          tries (in different cities) none were as good as the A-Z eye care. I am lucky to have family
+                          in
+                          Arcata that I visit and continue visiting this office. Their equipment, attention to detail,
+                          large selection of glasses, professionalism of all the staff, and, most importantly, the
+                          optometrists' knowledge and information shared during my appointments are superb! I've been a
+                          client for over 14 years!
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Elizabeth P.</h4>
+                        <h5>Arcata, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          I was very hard to fit for contacts but these guys stayed with it for a long time, long after
+                          others would have given up, until we finally got a pair of translating RGP contacts that
+                          worked for me. Their check ups are always VERY thorough. My last visit they found the tiniest
+                          little beginnings of what could be macular degeneration. I am going back in a month for a more
+                          detailed look and some genetic testing. Yes, a bit pricey but you get what you pay for.
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Cliff B.</h4>
+                        <h5>Eureka, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          I’ve always been a tough fit for contact lenses, but this team stuck with me far longer than
+                          most would. Thanks to their persistence, we eventually found a pair of translating RGP lenses
+                          that work great. Every check-up I’ve had has been incredibly thorough. During my last visit,
+                          they even caught the very early signs of possible macular degeneration. I’m scheduled for a
+                          follow-up and genetic testing next month. While the services aren’t cheap, the level of care,
+                          attention, and expertise absolutely justify the cost.
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Sarah L.</h4>
+                        <h5>McKinleyville, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          I’ve always been a tough fit for contact lenses, but this team stuck with me far longer than
+                          most would. Thanks to their persistence, we eventually found a pair of translating RGP lenses
+                          that work great. Every check-up I’ve had has been incredibly thorough. During my last visit,
+                          they even caught the very early signs of possible macular degeneration. I’m scheduled for a
+                          follow-up and genetic testing next month. While the services aren’t cheap, the level of care,
+                          attention, and expertise absolutely justify the cost.
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Sarah L.</h4>
+                        <h5>McKinleyville, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          I’ve always been a tough fit for contact lenses, but this team stuck with me far longer than
+                          most would. Thanks to their persistence, we eventually found a pair of translating RGP lenses
+                          that work great. Every check-up I’ve had has been incredibly thorough. During my last visit,
+                          they even caught the very early signs of possible macular degeneration. I’m scheduled for a
+                          follow-up and genetic testing next month. While the services aren’t cheap, the level of care,
+                          attention, and expertise absolutely justify the cost.
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Sarah L.</h4>
+                        <h5>McKinleyville, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div dir="ltr" class="swiper-slide">
+                  <div class="bg-darkgreen lg:px-12 lg:py-12 px-7 py-7">
+                    <div class="flex flex-col justify-center gap-y-7">
+                      <div>
+                        <img src="../assets/images/top quotes.svg" alt="" width="32" height="28">
+                      </div>
+                      <div class="text-caption-3">
+                        <p>
+                          I’ve always been a tough fit for contact lenses, but this team stuck with me far longer than
+                          most would. Thanks to their persistence, we eventually found a pair of translating RGP lenses
+                          that work great. Every check-up I’ve had has been incredibly thorough. During my last visit,
+                          they even caught the very early signs of possible macular degeneration. I’m scheduled for a
+                          follow-up and genetic testing next month. While the services aren’t cheap, the level of care,
+                          attention, and expertise absolutely justify the cost.
+                        </p>
+                      </div>
+                      <div class="flex justify-end">
+                        <img src="../assets/images/bottom quotes.svg" alt="">
+                      </div>
+                      <div class="text-right font-light font-secondary text-white">
+                        <h4 class="text-small">Sarah L.</h4>
+                        <h5>McKinleyville, CA</h5>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="middle-con flex lg:flex-col gap-10 mt-10">
+            <div class="swiper-button-next-custom cursor-pointer">
+              <img src="../assets/images/reload-bottom-green.svg" width="20" height="20" alt="next" aria-label="next">
+            </div>
+
+            <div class="swiper-button-prev-custom cursor-pointer">
+              <img src="../assets/images/reload-top-green.svg" width="20" height="20" alt="previous" aria-label="previous">
+            </div>
+          </div>
+
+          <div class="right-con w-full lg:w-5/12 xl:w-4/12">
+
+
+            <!-- Right Column (Text + Button) -->
+            <div class="w-full mt-10 lg:mt-0">
+              <div class="green-title-3 uppercase mb-5 lg:text-left text-center leading-[55px]">
+                <h2>Patient Testimonials</h2>
+              </div>
+              <div class="text-caption-1 lg:max-w-[400px] w-full">
+                <p>
+                  At A to Z Eye Care, nothing pleases us more than hearing from our beloved patients. We know that
+                  having
+                  clear, healthy eyes can make all the difference in the world. Our dedicated doctors and staff are
+                  thankful to have been improving the vision of the residents of Humboldt, Arcata, and Eureka for many
+                  years. We invite you to take a look below to see what some of our patients have said about our
+                  practice.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="w-full h-full bg-primary text-white">
+      <div class="container-fluid">
+        <div class="lg:px-[55px] lg:py-20 p-7">
+
+          <!-- Top Section -->
+          <div
+            class="text-center font-bold font-primary lg:text-[48px] text-2xl text-white uppercase tracking-[0.8px] mb-6">
+            <h2>Follow Us on Instagram</h2>
+            <h4 class="footersubtitle">@a.to.z.eye.care</h4>
+          </div>
+
+          <!-- Instagram Images -->
+          <div class="flex lg:flex-nowrap flex-wrap justify-center gap-5 pb-[55px] border-b border-white">
+            <div class="aspect-square w-[256px] max-w-full">
+              <img src="../assets/images/footer 5.webp" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square w-[256px] max-w-full">
+              <img src="../assets/images/footer 4.webp" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square w-[256px] max-w-full">
+              <img src="../assets/images/footer 3.webp" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square w-[256px] max-w-full">
+              <img src="../assets/images/footer 2.webp" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="aspect-square w-[256px] max-w-full">
+              <img src="../assets/images/footer 1.webp" alt="" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+
+          <!-- Bottom Section -->
+          <div class="flex flex-col lg:flex-row justify-between items-center pt-[55px] text-sm">
+
+            <!-- Left Links -->
+            <div
+              class="flex flex-col lg:flex-row lg:gap-[375px] gap-5 text-center lg:text-left font-secondary font-bold  tracking-[0.8px]">
+              <ul class="flex flex-col gap-5 ">
+                <li class="hover:underline">
+                  <a href="javascript:void(0)">Terms & Conditions</a>
+                </li>
+                <li class="hover:underline">
+                  <a href="javascript:void(0)">Privacy Policy</a>
+                </li>
+              </ul>
+
+
+              <ul class="flex flex-col gap-5">
+                <li class="hover:underline">
+                  <a href="javascript:void(0)">Careers</a>
+                </li>
+                <li class="hover:underline">
+                  <a href="javascript:void(0)">Blog</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Right Social + Copyright -->
+            <div class="flex flex-col  items-center gap-6 mt-6 lg:mt-0">
+              <!-- Social Icons -->
+              <div class="flex gap-10">
+                <a href="https://www.instagram.com/accounts/login/" target="_blank"><img
+                    src="../assets/images/instagram.svg" alt="Instagram" class="w-10 h-10"></a>
+                <a href="https://www.facebook.com/" target="_blank"><img src="../assets/images/facebook.svg"
+                    alt="Facebook" class="w-10 h-10"></a>
+                <a href="https://www.google.com/" target="_blank"><img src="../assets/images/google.svg" alt="Google"
+                    class="w-10 h-10"></a>
+              </div>
+
+              <!-- Copyright -->
+              <div class=" font-bold text-white font-secondary tracking-[0.8px]">
+                <p> © 2023 A To Z Eyecare</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="../assets/js/slider.js"></script>
+<script src="../assets/js/script.js"></script>
+
+</html>

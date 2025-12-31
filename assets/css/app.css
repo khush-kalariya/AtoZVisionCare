@@ -1,0 +1,302 @@
+@layer base, components, utilities;
+@import "tailwindcss";
+@import "./base.css";
+@import "./components.css";
+@import "./utlities.css";
+@import "./layout.css";
+
+@theme {
+  --font-primary: "Scotch Display";
+  --font-secondary: "Quasimoda";
+
+  --color-primary: #002e21;
+  --color-secondary: #009b6f;
+  --color-light-green: #e7fff5;
+  --color-green2: #00e4a3;
+  --color-light-Grey: #f4f4f4;
+  --color-darkgreen: #004834;
+  --color-fontgray: #404040;
+  --color-base-light: #F4F4F4;
+}
+
+/* ===================== */
+/* SCOTCH DISPLAY FONTS  */
+/* ===================== */
+
+/* Roman (400 normal) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Roman.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Roman.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Roman.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic (400 italic) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Italic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Italic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Light (300) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Light.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Light.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-LightItalic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-LightItalic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Medium (500) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Medium.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Medium.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-MediumItalic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-MediumItalic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* SemiBold (600) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-SemiBold.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-SemiBold.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-SemiBoldItalic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-SemiBoldItalic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold (700) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Bold.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Bold.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-BoldItalic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-BoldItalic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Fat (900) */
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-Fat.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-Fat.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-Fat.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scotch Display";
+  src: url("../assets/fonts/ScotchDisplay-FatItalic.woff2") format("woff2"),
+    url("../assets/fonts/ScotchDisplay-FatItalic.woff") format("woff"),
+    url("../assets/fonts/ScotchDisplay-FatItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Quasimoda  */
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Regular.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Regular.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Bold.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Bold.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Black.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Black.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-BoldItalic.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-BoldItalic.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Italic.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Italic.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-ExtraBold.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-ExtraBold.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-ExtraLight.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-ExtraLight.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Light.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Light.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Medium.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Medium.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-SemiBold.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-SemiBold.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-SemiBoldItalic.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-SemiBoldItalic.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-Thin.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-Thin.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-ThinItalic.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-ThinItalic.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-HairLine.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-HairLine.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-HairLine.ttf") format("truetype");
+  font-weight: 50;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quasimoda";
+  src: url("../assets/fonts/Quasimoda-HairLineItalic.woff2") format("woff2"),
+    url("../assets/fonts/Quasimoda-HairLineItalic.woff") format("woff"),
+    url("../assets/fonts/Quasimoda-HairLineItalic.ttf") format("truetype");
+  font-weight: 50;
+  font-style: italic;
+  font-display: swap;
+}

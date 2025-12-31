@@ -1,0 +1,80 @@
+.header-font {
+  @apply font-secondary tracking-[0.8px] font-bold text-white;
+}
+
+.hero-title {
+  @apply text-[64px];
+}
+
+.section-button {
+  @apply inline px-[35px] py-[15px] font-secondary font-bold text-white text-center bg-secondary 
+         transition-all duration-300 ease-in-out hover:bg-primary;
+}
+
+.bigtitle {
+  @apply lg:text-[64px] text-2xl font-secondary font-medium text-white tracking-[0.8px];
+}
+
+.title-White {
+  @apply text-[20px] font-bold tracking-[0.8px] font-secondary text-white mb-5;
+}
+
+.overlay-text {
+  @apply absolute  bottom-0 w-full h-[166px] flex items-end  justify-center bg-[linear-gradient(to_top,#002e21,#002e21bf_33.44%,#002e218f_59.13%,#002e2100)];
+}
+
+.green-title-1 {
+  @apply font-bold font-primary lg:text-[48px] text-[32px] text-darkgreen uppercase tracking-[0.8px];
+}
+
+.green-title-2 {
+  @apply lg:text-[32px] text-2xl font-secondary font-light text-darkgreen tracking-[0.8px];
+}
+
+.green-title-3 {
+  @apply font-bold font-primary lg:text-[48px] text-4xl text-darkgreen uppercase tracking-[0.8px] mb-5 lg:text-left text-center lg:leading-[55px];
+}
+
+.card {
+  @apply w-full h-auto object-contain;
+}
+
+.text-caption {
+  @apply mb-5 font-secondary text-fontgray font-light leading-[26px] tracking-[0.8px] lg:text-left text-center;
+}
+
+.text-caption-1 {
+  @apply mb-5 font-secondary text-fontgray font-light leading-[26px] tracking-[0.8px] text-left;
+}
+
+.text-caption-3 {
+  @apply text-white font-secondary font-bold tracking-[0.8px];
+}
+
+.text-small {
+  @apply text-[20px] font-bold font-secondary uppercase text-white tracking-[0.8px];
+}
+
+.footersubtitle {
+  @apply lg:text-2xl text-lg uppercase font-bold font-secondary text-green2 tracking-[0.8px];
+}
+
+.navtitle-animation {
+  @apply hover:text-secondary transition-colors duration-300;
+}
+
+.testimonialmargin {
+  @apply m-0;
+}
+
+/* .testimonialpadding{
+  @apply xl:pl-0 pl-[55px]
+} */
+
+.testimonialslider {
+  @apply xl:pl-0 lg:pl-[55px];
+}
+
+/* .testimonialpadding{
+  @apply lg:
+} */
